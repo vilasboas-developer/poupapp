@@ -1,0 +1,6 @@
+.container {
+    display: flex;
+    gap: 24px;
+    margin-inline: auto;
+    max-width: 1200px;
+}
