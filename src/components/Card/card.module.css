@@ -1,0 +1,19 @@
+.card {
+  background-color: var(--neutral-surface);
+  border-radius: 24px;
+  max-width: 435px;
+  overflow: clip;
+}
+
+.header {
+  background-color: var(--neutral-header);
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 1.2;
+  padding: 16px;
+  text-align: center;
+}
+
+.body {
+  min-height: 171px;
+}
