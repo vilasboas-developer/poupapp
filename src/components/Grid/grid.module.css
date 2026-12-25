@@ -1,0 +1,6 @@
+.grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: minmax(227px, auto);
+    gap: 24px;
+}

@@ -1,0 +1,19 @@
+.wrapper {
+  display: flex;
+  background-color: var(--neutral-darker);
+  border-radius: 8px;
+  height: 40px;
+  overflow: clip;
+  width: 85.29%;
+}
+
+.filled {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: var(--primary-highlight);
+  color: var(--neutral-darker);
+  font-weight: 500;
+  line-height: 1.2;
+  transition: width 0.3s ease;
+}

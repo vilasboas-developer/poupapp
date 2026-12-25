@@ -35,3 +35,7 @@ input {
   font-family: inherit;
   color: inherit;
 }
+
+input::placeholder {
+  color: inherit;
+}
