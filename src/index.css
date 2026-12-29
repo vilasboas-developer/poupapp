@@ -14,10 +14,13 @@
   /* Secondary colors */
   --color-secondary-income: #d6ff62;
   --color-secondary-expense: #f87828;
+
+  /* Typography */
+  --font-work-sans: "Work Sans", sans-serif;
 }
 
 @layer base {
   body {
-    @apply text-neutral-text
+    @apply bg-neutral-background font-work-sans text-neutral-text;
   }
 }
