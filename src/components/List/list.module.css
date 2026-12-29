@@ -1,0 +1,11 @@
+.list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-bottom: 48px;
+}
+
+.list li:not(:last-child) {
+  border-bottom: 1px solid var(--neutral-header);
+  padding-bottom: 16px;
+}
