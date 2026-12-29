@@ -1,0 +1,10 @@
+.actions {
+  display: flex;
+  justify-content: center;
+}
+
+.card-wrapper {
+  flex: 1;
+  justify-self: start;
+  padding-block: 32px 24px;
+}
