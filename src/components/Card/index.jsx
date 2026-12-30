@@ -11,7 +11,7 @@ const CardHeader = ({ children }) => {
 }
 
 const CardBody = ({ children }) => {
-  return <div>{children}</div>
+  return <div className="flex-1 flex justify-center items-center">{children}</div>
 }
 
 Card.Header = CardHeader
