@@ -1,0 +1,18 @@
+export const Card = ({ children }) => {
+  return (
+    <div className="bg-neutral-surface rounded-3xl overflow-clip flex flex-col">
+      {children}
+    </div>
+  )
+}
+
+const CardHeader = ({ children }) => {
+  return <div className="bg-neutral-header p-4 text-center text-xl font-bold leading-[1.2]">{children}</div>
+}
+
+const CardBody = ({ children }) => {
+  return <div>{children}</div>
+}
+
+Card.Header = CardHeader
+Card.Body = CardBody
