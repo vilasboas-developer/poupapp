@@ -7,11 +7,19 @@ export const Card = ({ children }) => {
 }
 
 const CardHeader = ({ children }) => {
-  return <div className="bg-neutral-header p-4 text-center text-xl font-bold leading-[1.2]">{children}</div>
+  return (
+    <div className="bg-neutral-header p-4 text-center text-xl font-bold leading-[1.2]">
+      {children}
+    </div>
+  )
 }
 
 const CardBody = ({ children }) => {
-  return <div className="flex-1 flex justify-center items-center">{children}</div>
+  return (
+    <div className="flex-1 flex justify-center items-center pt-8 px-4 pb-6">
+      {children}
+    </div>
+  )
 }
 
 Card.Header = CardHeader

@@ -3,6 +3,8 @@ const formatter = new Intl.NumberFormat('pt-BR', {
   currency: 'BRL',
 })
 
-export const formatCurrency = (value) => {
+const formatCurrency = (value) => {
   return formatter.format(Number(value) || 0)
 }
+
+export default formatCurrency

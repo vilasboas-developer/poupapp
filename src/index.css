@@ -16,11 +16,11 @@
   --color-secondary-expense: #f87828;
 
   /* Typography */
-  --font-work-sans: "Work Sans", sans-serif;
+  --font-main-family: "Work Sans", sans-serif;
 }
 
 @layer base {
   body {
-    @apply bg-neutral-background font-work-sans text-neutral-text;
+    @apply bg-neutral-background font-main-family text-neutral-text;
   }
 }

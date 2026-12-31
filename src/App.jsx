@@ -1,13 +1,13 @@
-import { Accounts } from './components/Accounts'
-import { Aside } from './components/Aside'
-import { Card } from './components/Card'
-import { Container } from './components/Container'
-import { DailyBudget } from './components/DailyBudget'
-import { Main } from './components/Main'
-import { SavingsStatus } from './components/SavingsStatus'
-import { SearchInput } from './components/SearchInput'
-import { Transactions } from './components/Transactions'
-import { Typography } from './components/Typography'
+import { Accounts } from './components/features/Accounts'
+import { Aside } from './components/layout/Aside'
+import { Card } from './components/ui/Card'
+import { Container } from './components/layout/Container'
+import { DailyBudget } from './components/features/DailyBudget'
+import { Main } from './components/layout/Main'
+import { SavingsStatus } from './components/features/SavingsStatus'
+import { SearchInput } from './components/ui/SearchInput'
+import { Transactions } from './components/features/Transactions'
+import { Typography } from './components/ui/Typography'
 
 function App() {
   return (
@@ -22,7 +22,7 @@ function App() {
               Veja como estão suas finanças hoje.
             </Typography>
           </div>
-          <section className="grid grid-cols-2 gap-6">
+          <section className="grid grid-cols-2 grid-rows-[auto_minmax(27.1875rem,auto)] gap-6">
             <Card>
               <Card.Header>Orçamento diário disponível:</Card.Header>
               <Card.Body>
